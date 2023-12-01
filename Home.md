@@ -12,6 +12,9 @@ IntelliJ
 STS
 PGAdmin
 
+# Lenguaje
+Java 17
+
 # Dependencias
 Spring boot web
 Spring-cloud-starter-netflix-eureka-server
@@ -21,11 +24,10 @@ devtools
 lombok
 jpa
 h2
-java 17
-bbdd postgres
+BBDD postgresSQL
 
 # Start project 
-el comando es maven install
-para levantar el proyecto - run as
+- instalación del proyecto: maven install
+- levantar el proyecto: run as
 
 
