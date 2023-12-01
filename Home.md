@@ -7,24 +7,20 @@ Reutilizable, vendible y demostrable.
 Decidimos para esta prueba de concepto, construir un servicio para una hipotética empresa que sus operaciones se gestionan en idioma español.
 
 # Herramientas
-Postman
-IntelliJ
-STS
-PGAdmin
+- Postman
+- IntelliJ
+- STS
+- PGAdmin
 
 # Lenguaje
 Java 17
 
 # Dependencias
-Spring boot web
-Spring-cloud-starter-netflix-eureka-server
-Org.glassfish.jaxb
-Spring Eureka Server o Spring boot actuator 
-devtools
-lombok
-jpa
-h2
-BBDD postgresSQL
+- Spring-boot WEB
+- Spring Cloud Eureka Server 
+- Lombok
+- JPA
+- BBDD postgresSQL
 
 # Start project 
 - instalación del proyecto: maven install
