@@ -1,4 +1,4 @@
-Tabla de errores
+# Tabla de errores
 
 | id_error | VARCHAR(36) |
 |---|---|
