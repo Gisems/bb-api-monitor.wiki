@@ -4,7 +4,7 @@
 - Principio de Abierto - Cerrado:  También contamos con que las clases estén abiertas para poder extenderse y cerradas para su modificación.
 
 # Eureka
-Eureka Server: es un componente del conjunto de herramientas Netflix OSS (Open Source Software) utilizado para implementar el servicio de registro y descubrimiento en un entorno de microservicios. Es una parte clave de la arquitectura basada en microservicios y se utiliza junto con otros servicios para facilitar la escalabilidad y la resiliencia de aplicaciones distribuidas.
+Eureka Server es un componente del conjunto de herramientas Netflix OSS (Open Source Software) utilizado para implementar el servicio de registro y descubrimiento en un entorno de microservicios. Es una parte clave de la arquitectura basada en microservicios y se utiliza junto con otros servicios para facilitar la escalabilidad y la resiliencia de aplicaciones distribuidas.
 
 En un entorno de microservicios, donde una aplicación se divide en componentes más pequeños e independientes, el servicio de registro y descubrimiento es esencial para que los diversos microservicios puedan encontrar y comunicarse entre sí de manera dinámica.
 
