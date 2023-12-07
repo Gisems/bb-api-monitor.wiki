@@ -22,7 +22,7 @@ Java 17
 - JPA
 - BBDD postgresSQL
 
-# Start project 
+# Levantar proyecto 
 - instalación del proyecto: maven install
 - levantar el proyecto: run as
 
